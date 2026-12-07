@@ -1,3 +1,4 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #!/usr/bin/env python3
 """Estrae fotografie già pubblicate nel Bilancio sociale Angoli di Mondo 2025.
 
@@ -19,11 +20,13 @@ doc = fitz.open(stream=reply.content, filetype="pdf")
 # Riferimenti delle immagini incorporati nel PDF pubblico. I ritagli sono stati
 # controllati visivamente; mantenere indicazione della pagina di origine.
 photos = [
+    ("volontarie-riuso.jpg", 22, 242, None),
     ("riuso-mercato.jpg", 56, 377, (0, 0, 490, 260)),
     ("commercio-equo.jpg", 44, 335, (0, 0, 490, 260)),
     ("persone-lavoro.jpg", 16, 220, (0, 0, 1000, 260)),
     ("recupero-usato.jpg", 52, 371, None),
     ("equo-relazioni.jpg", 43, 328, None),
+    ("educazione-padova-insegna.jpg", 58, 392, None),
 ]
 for filename, page, xref, crop in photos:
     images_on_page = {entry[0] for entry in doc[page - 1].get_images(full=True)}
