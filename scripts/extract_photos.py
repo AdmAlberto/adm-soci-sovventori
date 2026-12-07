@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #!/usr/bin/env python3
 """Estrae fotografie già pubblicate nel Bilancio sociale Angoli di Mondo 2025.
 
